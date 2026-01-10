@@ -1,0 +1,108 @@
+/*
+==========================
+RESET
+==========================
+*/
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+}
+
+/*
+==========================
+VARIABLES
+==========================
+*/
+
+:root {
+  --primary-color: #f8b14a;
+  --secondary-color: #875d45;
+}
+
+
+/*
+==========================
+IMPORT FONT
+==========================
+*/
+
+@font-face {
+  font-family: "RobotoRegular";
+  src: url("./assets/font/Roboto/static/Roboto_Condensed-Regular.ttf") format("truetype")
+}
+
+body {
+  font-family: "RobotoRegular";
+  background-color: var(--primary-color);
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  height: 100vh;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/*
+==========================
+CARD COUNTER
+==========================
+*/
+
+.counter {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6rem;
+}
+
+.counter__button {
+  all: unset;
+  width: 100px;
+  min-height: 100px;
+  border: 5px solid var(--secondary-color);
+  padding: 1rem;
+  border-radius: 100%;
+  background-size: 80%;
+  background-repeat: no-repeat;
+  background-position: center;
+  cursor: pointer;
+}
+
+.counter__button:nth-of-type(1) {
+  background-image: url("./assets/img/minus-sign.png");
+}
+
+.counter__button:nth-of-type(2) {
+  background-image: url("./assets/img/plus.png");
+}
+
+.card {
+  background-color: var(--secondary-color);
+  max-width: 180px;
+  min-height: 200px;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+  box-shadow: 0px 5px 25px -9px rgba(0,0,0,0.75);
+  -webkit-box-shadow: 0px 5px 25px -9px rgba(0,0,0,0.75);
+  -moz-box-shadow: 0px 5px 25px -9px rgba(0,0,0,0.75);
+}
+
+.card__content {
+  font-size: 6rem;
+  color: white;
+  text-shadow: 0px 5px 4px rgba(0,0,0,0.75);
+}
